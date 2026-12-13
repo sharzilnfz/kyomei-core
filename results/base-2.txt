@@ -1,0 +1,23 @@
+Benchmark                       Median ns     Min ns     P95 ns
+----------------------------------------------------------------
+StreamParser/Burst500Small        99259.2    97511.7   108166.9
+StreamParser/Burst100R60i         35430.4    34109.8    37750.0
+StreamParser/NoisySplit17B        16691.7    16414.8    17246.2
+Packet/Encode152B                    99.0       97.8      103.2
+Packet/Encode10B                     89.1       89.0       90.4
+StateParse/R60i_D1202              1878.7     1865.9     1980.4
+StateParse/LifeQ30_A3028            582.8      578.6      611.6
+Profile/DetectNoHint_D1202         4303.0     4276.2     4334.1
+Profile/LookupAll12                5193.6     5176.4     6077.9
+Model/Guess14Names                69534.5    68896.0    74456.0
+EQ/Packet_R60i_Interleaved         2191.2     2187.0     2208.6
+EQ/Packet_Liberty4NC_DRC           2549.8     2533.1     2558.3
+EQ/Packet_SpaceQ45_DRC             1956.4     1946.1     2045.8
+EQ/ApplyDRC_Standalone              274.1      273.0      281.0
+SoundModes/Migration_A3035         9740.9     9717.6     9789.1
+SoundModes/Migration_A3947        15292.6    15261.3    15429.5
+Buttons/SetAndDiff_D1202            222.6      221.8      234.2
+Format/PacketDesc152B            117578.7   117112.9   121676.9
+Format/MacAddressString            4800.6     4728.1     6104.5
+Widget/FileURL                     4633.7     4557.4     4931.1
+checksum=172059840
